@@ -1,0 +1,23 @@
+:root{--accent:#ff3d71;--gold:#f5c542}
+html,body{height:100%;background:#000;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.no-scrollbar::-webkit-scrollbar{display:none}.no-scrollbar{scrollbar-width:none}
+.vip-pill{background:#333;color:#ddd}.vip-pill.on{background:linear-gradient(90deg,var(--gold),#ff9f1a);color:#000}
+.cat{white-space:nowrap;padding:6px 14px;border-radius:999px;font-size:13px;background:rgba(255,255,255,.08)}
+.cat.active{background:var(--accent);font-weight:700}
+.card{position:relative;border-radius:10px;overflow:hidden;background:#111}
+.card img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+.card .meta{position:absolute;inset:auto 0 0 0;padding:20px 6px 6px;background:linear-gradient(transparent,rgba(0,0,0,.9));font-size:11px}
+.tag{position:absolute;top:4px;left:4px;font-size:9px;font-weight:800;padding:2px 6px;border-radius:4px}
+.tag.HOT{background:var(--accent)}.tag.NEW{background:#22c55e}.tag.VIP{background:var(--gold);color:#000}.tag.FREE{background:#3b82f6}
+.eps{position:absolute;top:4px;right:4px;font-size:9px;background:rgba(0,0,0,.6);padding:2px 5px;border-radius:4px}
+.nav-i{padding:8px 0;color:#888;text-align:center}.nav-i.active{color:var(--accent)}.nav-i span{display:block;font-size:20px}
+.round-btn{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.15);backdrop-filter:blur(6px)}
+.watermark{position:absolute;z-index:8;pointer-events:none;font-size:12px;color:rgba(255,255,255,.28);text-shadow:0 0 3px #000;animation:float 14s linear infinite}
+@keyframes float{0%{top:12%;left:5%}25%{top:30%;left:55%}50%{top:60%;left:15%}75%{top:75%;left:50%}100%{top:12%;left:5%}}
+.ep-b{padding:10px 0;border-radius:8px;background:rgba(255,255,255,.08);font-size:13px;text-align:center}
+.ep-b.cur{background:var(--accent)}.ep-b.lock{color:#888}
+.sheet{animation:up .25s ease-out}@keyframes up{from{transform:translateY(100%)}to{transform:none}}
+.pay-m{padding:10px;border-radius:10px;background:rgba(255,255,255,.08);font-weight:700}.pay-m.active{outline:2px solid var(--accent)}
+.plan{padding:14px;border-radius:14px;background:rgba(255,255,255,.08)}
+.plan-vip{background:linear-gradient(135deg,#5a3d00,#b8860b);outline:1px solid var(--gold)}
+#drawer.show,#unlock.show{display:flex}
